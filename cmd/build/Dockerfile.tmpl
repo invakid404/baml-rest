@@ -35,7 +35,7 @@ RUN cargo build --release -p baml-cli -p baml_cffi
 
 # Builder stage: Node.js + Go combined environment
 # renovate: datasource=docker
-FROM node:24.17.0-bookworm@sha256:5cd3e3ef34a5e35d25640f2eeba687e86581e253d52e19a002b169dc9f13bb9e AS builder
+FROM node:24.24.0-bookworm@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f AS builder
 
 # Install Go (multi-architecture support)
 ARG TARGETARCH{{ if .defaultTargetArch }}={{ .defaultTargetArch }}{{ end }}
